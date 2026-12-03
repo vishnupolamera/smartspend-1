@@ -12,6 +12,7 @@ Medium-level Web Technology project using HTML5, CSS3, JavaScript and Supabase (
 - Monthly budget saved in Supabase
 - Search/filter transactions and export CSV
 - Responsive interface
+### project linke=https://vishnupolamera.github.io/smartspend-1/
 
 ## Setup (required once)
 1. Create a free project at https://supabase.com/.
