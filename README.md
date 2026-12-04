@@ -213,19 +213,11 @@ The following images are screenshots supplied for this project.
 
 ### 17.1 Dashboard Overview
 
-![SmartSpend dashboard overview](screenshots/dashboard-overview.webp)
+<img width="944" height="227" alt="image" src="https://github.com/user-attachments/assets/d1602a88-53d9-43c9-b99d-9dde55b12fb8" />
 
-### 17.2 Supabase Sign-in and Balance Summary
+### 17.2 Monthly Overview and Budget
+<img width="721" height="418" alt="image" src="https://github.com/user-attachments/assets/be290251-774b-411a-ad42-62906a68822d" />
 
-![Supabase sign-in and balance summary](screenshots/sign-in-and-balance-cards.webp)
-
-### 17.3 Monthly Overview and Budget
-
-![Monthly overview and budget](screenshots/monthly-overview-and-budget.webp)
-
-### 17.4 Recent Transactions
-
-![Recent transactions](screenshots/recent-transactions.webp)
 
 **Live Application:** https://vishnupolamera.github.io/smartspend-1/
 
